@@ -1,0 +1,82 @@
+WA_Red WA_Green WA_Blue
+-WA_Red -WA_Green
+-WA_Red -WA_Blue
+-WA_Green -WA_Blue
+NT_Red NT_Green NT_Blue
+-NT_Red -NT_Green
+-NT_Red -NT_Blue
+-NT_Green -NT_Blue
+SA_Red SA_Green SA_Blue
+-SA_Red -SA_Green
+-SA_Red -SA_Blue
+-SA_Green -SA_Blue
+Q_Red Q_Green Q_Blue
+-Q_Red -Q_Green
+-Q_Red -Q_Blue
+-Q_Green -Q_Blue
+NSW_Red NSW_Green NSW_Blue
+-NSW_Red -NSW_Green
+-NSW_Red -NSW_Blue
+-NSW_Green -NSW_Blue
+V_Red V_Green V_Blue
+-V_Red -V_Green
+-V_Red -V_Blue
+-V_Green -V_Blue
+T_Red T_Green T_Blue
+-T_Red -T_Green
+-T_Red -T_Blue
+-T_Green -T_Blue
+-WA_Red -NT_Red
+-WA_Green -NT_Green
+-WA_Blue -NT_Blue
+-WA_Red -SA_Red
+-WA_Green -SA_Green
+-WA_Blue -SA_Blue
+-NT_Red -WA_Red
+-NT_Green -WA_Green
+-NT_Blue -WA_Blue
+-NT_Red -SA_Red
+-NT_Green -SA_Green
+-NT_Blue -SA_Blue
+-NT_Red -Q_Red
+-NT_Green -Q_Green
+-NT_Blue -Q_Blue
+-SA_Red -WA_Red
+-SA_Green -WA_Green
+-SA_Blue -WA_Blue
+-SA_Red -NT_Red
+-SA_Green -NT_Green
+-SA_Blue -NT_Blue
+-SA_Red -Q_Red
+-SA_Green -Q_Green
+-SA_Blue -Q_Blue
+-SA_Red -NSW_Red
+-SA_Green -NSW_Green
+-SA_Blue -NSW_Blue
+-SA_Red -V_Red
+-SA_Green -V_Green
+-SA_Blue -V_Blue
+-Q_Red -NT_Red
+-Q_Green -NT_Green
+-Q_Blue -NT_Blue
+-Q_Red -SA_Red
+-Q_Green -SA_Green
+-Q_Blue -SA_Blue
+-Q_Red -NSW_Red
+-Q_Green -NSW_Green
+-Q_Blue -NSW_Blue
+-NSW_Red -SA_Red
+-NSW_Green -SA_Green
+-NSW_Blue -SA_Blue
+-NSW_Red -Q_Red
+-NSW_Green -Q_Green
+-NSW_Blue -Q_Blue
+-NSW_Red -V_Red
+-NSW_Green -V_Green
+-NSW_Blue -V_Blue
+-V_Red -SA_Red
+-V_Green -SA_Green
+-V_Blue -SA_Blue
+-V_Red -NSW_Red
+-V_Green -NSW_Green
+-V_Blue -NSW_Blue

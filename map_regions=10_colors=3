@@ -1,0 +1,112 @@
+Region1_Red Region1_Blue Region1_Green
+-Region1_Red -Region1_Blue
+-Region1_Red -Region1_Green
+-Region1_Blue -Region1_Green
+Region2_Red Region2_Blue Region2_Green
+-Region2_Red -Region2_Blue
+-Region2_Red -Region2_Green
+-Region2_Blue -Region2_Green
+Region3_Red Region3_Blue Region3_Green
+-Region3_Red -Region3_Blue
+-Region3_Red -Region3_Green
+-Region3_Blue -Region3_Green
+Region4_Red Region4_Blue Region4_Green
+-Region4_Red -Region4_Blue
+-Region4_Red -Region4_Green
+-Region4_Blue -Region4_Green
+Region5_Red Region5_Blue Region5_Green
+-Region5_Red -Region5_Blue
+-Region5_Red -Region5_Green
+-Region5_Blue -Region5_Green
+Region6_Red Region6_Blue Region6_Green
+-Region6_Red -Region6_Blue
+-Region6_Red -Region6_Green
+-Region6_Blue -Region6_Green
+Region7_Red Region7_Blue Region7_Green
+-Region7_Red -Region7_Blue
+-Region7_Red -Region7_Green
+-Region7_Blue -Region7_Green
+Region8_Red Region8_Blue Region8_Green
+-Region8_Red -Region8_Blue
+-Region8_Red -Region8_Green
+-Region8_Blue -Region8_Green
+Region9_Red Region9_Blue Region9_Green
+-Region9_Red -Region9_Blue
+-Region9_Red -Region9_Green
+-Region9_Blue -Region9_Green
+Region10_Red Region10_Blue Region10_Green
+-Region10_Red -Region10_Blue
+-Region10_Red -Region10_Green
+-Region10_Blue -Region10_Green
+-Region1_Red -Region3_Red
+-Region1_Blue -Region3_Blue
+-Region1_Green -Region3_Green
+-Region1_Red -Region10_Red
+-Region1_Blue -Region10_Blue
+-Region1_Green -Region10_Green
+-Region1_Red -Region2_Red
+-Region1_Blue -Region2_Blue
+-Region1_Green -Region2_Green
+-Region2_Red -Region1_Red
+-Region2_Blue -Region1_Blue
+-Region2_Green -Region1_Green
+-Region2_Red -Region5_Red
+-Region2_Blue -Region5_Blue
+-Region2_Green -Region5_Green
+-Region3_Red -Region1_Red
+-Region3_Blue -Region1_Blue
+-Region3_Green -Region1_Green
+-Region3_Red -Region8_Red
+-Region3_Blue -Region8_Blue
+-Region3_Green -Region8_Green
+-Region4_Red -Region8_Red
+-Region4_Blue -Region8_Blue
+-Region4_Green -Region8_Green
+-Region4_Red -Region7_Red
+-Region4_Blue -Region7_Blue
+-Region4_Green -Region7_Green
+-Region4_Red -Region10_Red
+-Region4_Blue -Region10_Blue
+-Region4_Green -Region10_Green
+-Region5_Red -Region2_Red
+-Region5_Blue -Region2_Blue
+-Region5_Green -Region2_Green
+-Region5_Red -Region8_Red
+-Region5_Blue -Region8_Blue
+-Region5_Green -Region8_Green
+-Region5_Red -Region9_Red
+-Region5_Blue -Region9_Blue
+-Region5_Green -Region9_Green
+-Region6_Red -Region7_Red
+-Region6_Blue -Region7_Blue
+-Region6_Green -Region7_Green
+-Region7_Red -Region4_Red
+-Region7_Blue -Region4_Blue
+-Region7_Green -Region4_Green
+-Region7_Red -Region6_Red
+-Region7_Blue -Region6_Blue
+-Region7_Green -Region6_Green
+-Region7_Red -Region10_Red
+-Region7_Blue -Region10_Blue
+-Region7_Green -Region10_Green
+-Region8_Red -Region3_Red
+-Region8_Blue -Region3_Blue
+-Region8_Green -Region3_Green
+-Region8_Red -Region4_Red
+-Region8_Blue -Region4_Blue
+-Region8_Green -Region4_Green
+-Region8_Red -Region5_Red
+-Region8_Blue -Region5_Blue
+-Region8_Green -Region5_Green
+-Region9_Red -Region5_Red
+-Region9_Blue -Region5_Blue
+-Region9_Green -Region5_Green
+-Region10_Red -Region1_Red
+-Region10_Blue -Region1_Blue
+-Region10_Green -Region1_Green
+-Region10_Red -Region7_Red
+-Region10_Blue -Region7_Blue
+-Region10_Green -Region7_Green
+-Region10_Red -Region4_Red
+-Region10_Blue -Region4_Blue
+-Region10_Green -Region4_Green
